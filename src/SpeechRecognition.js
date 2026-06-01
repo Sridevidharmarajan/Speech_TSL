@@ -1,7 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import SpeechRecognition, { useSpeechRecognition } from "react-speech-recognition";
 import fontPath from './assets/CinzelDecorative-Regular.ttf';
-import logo from './assets/silent-gestures-logo.png';
 import "./SpeechRecognitionComponent.css"; 
 
 const SpeechRecognitionComponent = () => {
@@ -16,8 +15,7 @@ const SpeechRecognitionComponent = () => {
     },
   ];
 
-  const { transcript, listening } = useSpeechRecognition({ commands });
-
+  useSpeechRecognition({ commands });
   useEffect(() => {
     const styleSheet = document.styleSheets[0];
     const fontFace = `
